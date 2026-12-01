@@ -1,6 +1,6 @@
 ### Fabrício de Oliveira
 
-Professor and researcher in Agrometeorology and Environmental Data Science at UTFPR (Federal University of Technology – Paraná), Santa Helena campus, and leader of the GAMBI-TEC research group.
+Professor and researcher in Agrometeorology and Environmental Data Science at UTFPR (Federal University of Technology – Paraná), Santa Helena campus.
 I work on climate, evapotranspiration, crop modeling and emulation, soils and remote sensing, mostly with Python and Google Earth Engine.
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--7373--0667-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-7373-0667)
