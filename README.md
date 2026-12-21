@@ -82,7 +82,7 @@ Köppen-Geiger, Thornthwaite and Holdridge life zones at ~1 km (CHELSA V2.1, 199
 
 #### In progress
 
-multi-criteria soybean sowing framework · climatological water balance with soil water holding capacity from MapBiomas Soil · climatic and textural controls of soil fertility in southern Brazil · climate and soil organic carbon in Brazil.
+Multi-criteria soybean sowing framework · climatological water balance with soil water holding capacity from MapBiomas Soil · climatic and textural controls of soil fertility in southern Brazil · climate and soil organic carbon in Brazil.
 
 ---
 
