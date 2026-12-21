@@ -40,6 +40,7 @@ I work on climate, evapotranspiration, crop modeling and emulation, soils and re
 | [**CROPGRO_soybean_br**](https://github.com/fcoliveira-utfpr/CROPGRO_soybean_br) | Nationwide maturity-group calibration of CROPGRO-Soybean (DSSAT 4.8) for Brazil, inversion of MODIS phenology into the effective maturity group and sowing date (2000–2024), and water limitation of yield. [Interactive atlas](https://fcoliveira-utfpr.github.io/CROPGRO_soybean_br/). |
 | [**Ky_br**](https://github.com/fcoliveira-utfpr/Ky_br) | Yield response factor to water deficit (*Ky*) by soybean growth phase in Brazil: 68,510 CROPGRO-Soybean simulations at 224 sites, with Brazilian cultivars and the sowing dates farmers actually use. |
 | [**soybean_yield_forecasts**](https://github.com/fcoliveira-utfpr/soybean_yield_forecasts) | Soybean yield forecasts for 49 municipalities of western Paraná (2001–2025) from MODIS, ERA5-Land and CHIRPS: season-blocked validation, spatio-temporal error structure and shortfall risk. |
+| [**physics_guided_soybean**](https://github.com/fcoliveira-utfpr/physics_guided_soybean) | *(in progress)* Carbon physics, water physics or both? A controlled comparison of physics-guided deep learning for municipal soybean yield in southern Brazil (Paraná, with transfer to MS, RS, GO and MT), testing accuracy, extrapolation, parameter identifiability and response to interventions, and the role of soil organic carbon under drought. |
 | [**ML_maize_pr**](https://github.com/fcoliveira-utfpr/ML_maize_pr) | Hybrid FAO Agro-Ecological Zone + machine learning model for second-season maize yield in the 399 municipalities of Paraná, with economic risk analysis of the sowing date in soybean–maize double cropping. |
 | [**trigo_mask**](https://github.com/fcoliveira-utfpr/trigo_mask) | Annual 10-m wheat maps for Paraná, Santa Catarina and Rio Grande do Sul (2017–2025), trained on rural credit (SICOR) field polygons and Sentinel-2/1 time series, with design-based accuracy assessment and a yearly threshold recalibrated without official statistics. |
 | [**territorio_irrigacao**](https://github.com/fcoliveira-utfpr/territorio_irrigacao) | Surface-water irrigation potential of Paraná for its 13,850 ottobasins under the allocation rules in force, crop succession and ENSO variability: probabilistic design demand from BR-DWGD, network-consistent allocation, linear programming and Sobol sensitivity analysis. |
@@ -81,7 +82,7 @@ Köppen-Geiger, Thornthwaite and Holdridge life zones at ~1 km (CHELSA V2.1, 199
 
 #### In progress
 
-Physics-guided deep learning for soybean yield · multi-criteria soybean sowing framework · climatological water balance with soil water holding capacity from MapBiomas Soil · climatic and textural controls of soil fertility in southern Brazil · climate and soil organic carbon in Brazil.
+multi-criteria soybean sowing framework · climatological water balance with soil water holding capacity from MapBiomas Soil · climatic and textural controls of soil fertility in southern Brazil · climate and soil organic carbon in Brazil.
 
 ---
 
